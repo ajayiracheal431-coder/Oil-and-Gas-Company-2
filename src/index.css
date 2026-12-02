@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #050e1a;
+  --color-navy-900: #081526;
+  --color-navy-800: #0e223d;
+  --color-navy-700: #163257;
+
+  --color-gold-300: #dec28b;
+  --color-gold-400: #c9a45c;
+  --color-gold-500: #b8924a;
+  --color-gold-600: #9a7634;
+
+  --color-alabaster: #f7f6f2;
+  --color-stone: #e5e2dc;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  --shadow-card: 0 10px 30px -10px rgba(8, 21, 38, 0.08);
+  --shadow-card-hover: 0 20px 40px -12px rgba(8, 21, 38, 0.14);
+  --shadow-floating: 0 24px 48px -12px rgba(5, 14, 26, 0.45);
+}
+
+@layer utilities {
+  .bento-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(8, 21, 38, 0.25) 0%,
+      rgba(8, 21, 38, 0.58) 48%,
+      rgba(5, 14, 26, 0.94) 100%
+    );
+  }
+
+  .hero-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(5, 14, 26, 0.76) 0%,
+      rgba(8, 21, 38, 0.62) 55%,
+      rgba(5, 14, 26, 0.9) 100%
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
